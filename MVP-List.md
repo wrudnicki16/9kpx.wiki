@@ -17,7 +17,7 @@
 ### Day 9
 * Friday: Add likes to show image page
 
-Checklist:
+**Checklist**:
 1. Backend: DB, model, controller, views
 2. Redux Loop: ajax, actions, reducer
 3. Presentational Components
