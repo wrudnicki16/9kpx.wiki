@@ -17,6 +17,14 @@
 ### Day 9
 * Friday: Add likes to show image page
 
+Checklist:
+1. Backend: DB, model, controller, views
+2. Redux Loop: ajax, actions, reducer
+3. Presentational Components
+4. Styling
+5. Smooth, bug free navigation
+6. Adequate and appropriate seeds
+
 Future Features:
 
 1. Categories - fav categories on first login for discovery
