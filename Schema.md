@@ -22,7 +22,7 @@
 | `url`                | string    | not null, unique               |
 | `date_taken`         | date      | none                           |
 | `category`           | string    | not null                       |
-| `created_at`         | datetime  | not null                       |
+| `created_at`         | datetime  | not null, indexed              |
 | `updated_at`         | datetime  | not null                       |
 
  ## `follows`
