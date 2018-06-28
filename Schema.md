@@ -20,12 +20,15 @@
 | `description`        | text      | not null                       |
 | `poster_id`          | integer   | not null, indexed, foreign key |
 | `url`                | string    | not null, unique               |
+| `date_taken`         | date      | none                           |
+| `category`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
  ## `follows`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
 | `followee_id`        | integer   | not null, indexed, foreign key |
 | `follower_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -34,6 +37,7 @@
  ## `likes`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
 | `liker_id`           | integer   | not null, indexed, foreign key |
 | `liked_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
