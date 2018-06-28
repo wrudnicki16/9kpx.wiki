@@ -15,11 +15,11 @@
 * `PATCH /api/users/:userId/photos/:id` - edits a photo
 * `DELETE /api/users/:userId/photos/:id` - deletes a photo
 ### `follows`
-* `POST /api/users/:userId/follows` - follow a user
-* `DELETE /api/users/:userId/follows/:followId` - unfollow a user
+* `POST /api/follows` - follow a user
+* `DELETE /api/follows/:followId` - unfollow a user
 ### `likes`
-* `POST /api/photos/:photoId/likes` - like a photo
-* `DELETE /api/photos/:photoId/likes/:likeId` - unlike a photo
+* `POST /api/likes` - like a photo
+* `DELETE /api/likes/:likeId` - unlike a photo
 
 ## Frontend Routes
 * `/login` - has limit 20 of all photos below, same with signup.
