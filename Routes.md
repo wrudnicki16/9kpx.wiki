@@ -9,11 +9,11 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `photos`
-* `GET /api/photos` - returns relevant photos (filtered by data/params)
-* `GET /api/photos/:id` - returns a photo
-* `POST /api/photos` - uploads a photo
-* `PATCH /api/photos/:id` - edits a photo
-* `DELETE /api/photos/:id` - deletes a photo
+* `GET /api/users/:userId/photos` - returns relevant photos (filtered by data/params)
+* `GET /api/users/:userId/photos/:id` - returns a photo
+* `POST /api/users/:userId/photos` - uploads a photo
+* `PATCH /api/users/:userId/photos/:id` - edits a photo
+* `DELETE /api/users/:userId/photos/:id` - deletes a photo
 ### `follows`
 * `POST /api/follows/:userId` - follow a user
 * `DELETE /api/follows/:userId` - unfollow a user
