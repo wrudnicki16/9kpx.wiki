@@ -16,7 +16,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
+| `title`              | string    | not null, indexed              |
 | `description`        | text      | not null                       |
 | `poster_id`          | integer   | not null, indexed, foreign key |
 | `url`                | string    | not null, unique               |
